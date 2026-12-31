@@ -75,3 +75,7 @@ Nothing in this package has been run on hardware since it was rewritten - the EI
 FDPLL block included; the clock, pin and interrupt tables were checked against the data sheet,
 not against a board. The old `kvasir_atsame51j18a` package this replaces had copied its SERCOM
 pin table from the D21 - that table is new here.
+
+## License
+
+MIT, see [LICENSE](LICENSE). `chip.svd` comes from Microchip under the Apache License 2.0 (its header).
